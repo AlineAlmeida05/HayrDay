@@ -6,8 +6,8 @@
   "scripts": {
     "build": "webpack",
     "dev": "webpack server",
+    "start": "json-server --watch server.json --port $PORT",
     "server": "json-server --watch server.json --port 3333",
-    "start": "concurrently \"npm run server\" \"npm run dev\"",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
