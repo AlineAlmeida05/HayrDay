@@ -9,7 +9,8 @@
     "start": "json-server --watch server.json --port $PORT",
     "server": "json-server --watch server.json --port 3333",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "postinstall": "npm install json-server"
   },
   "dependencies": {
     "dayjs": "^1.11.10",
