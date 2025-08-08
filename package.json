@@ -5,9 +5,9 @@
   "homepage": "https://AlineAlmeida05.github.io/hayrday",
   "scripts": {
     "build": "webpack",
-    "dev": "webpack server",
-    "start": "json-server --watch server.json --port $PORT",
+    "start": "concurrently \"npm run server\" \"npm run dev\"",
     "server": "json-server --watch server.json --port 3333",
+    "dev": "webpack server",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "postinstall": "npm install json-server"
@@ -31,6 +31,6 @@
     "webpack-dev-server": "^5.2.2"
   },
   "engines": {
-  "node": "22.x"
-}
+    "node": "22.x"
+  }
 }
