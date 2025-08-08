@@ -8,8 +8,9 @@ module.exports = {
 
     entry: path.resolve(__dirname, 'src', 'main.js'),
     output: {
-        filename: "main.js",
         path: path.resolve(__dirname, 'dist'),
+        filename: 'main.js',
+        clean: true
     },
 
     devServer: {
